@@ -1,0 +1,5 @@
+{
+  "name": "Restaurant Staff Planner 2",
+  "description": "An application to visually organize restaurant staff on a floor plan for different shifts. Drag and drop employees to their positions, manage the employee list, and print the daily plan.",
+  "requestFramePermissions": []
+}
